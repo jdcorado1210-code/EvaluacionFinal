@@ -1,0 +1,25 @@
+:root{--bg:#eaf5ec;--card:#fff;--ink:#12301d;--muted:#4b6656;--g:#2e7d32;--gd:#1b5e20;--gl:#c8e6c9;--line:#b7d7ba;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f2216;--card:#16301f;--ink:#e6f4e8;--muted:#9fc2a8;--g:#66bb6a;--gd:#a5d6a7;--gl:#244a2f;--line:#2f5a3a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,Arial,sans-serif;line-height:1.5}
+header{background:var(--g);color:#fff;padding:22px 16px;text-align:center}
+header h1{margin:0;font-size:1.7rem}
+header p{margin:4px 0 0;opacity:.92;font-size:.95rem}
+main{max-width:900px;margin:22px auto;padding:0 16px;display:grid;gap:20px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:20px}
+h2{margin:0 0 12px;color:var(--gd);font-size:1.25rem}
+label{display:block;font-weight:600;margin:12px 0 4px}
+input{width:100%;padding:11px;font-size:1rem;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+input:focus{outline:3px solid var(--g);outline-offset:1px}
+button{margin-top:16px;padding:12px 22px;font-size:1rem;font-weight:700;border:0;border-radius:8px;background:var(--g);color:#fff;cursor:pointer}
+button:hover{background:var(--gd)}
+button.sec{background:var(--gl);color:var(--gd);margin-left:8px}
+#res{display:none;margin-top:18px;padding:16px;border-radius:10px;background:var(--gl);border-left:8px solid var(--g)}
+#res .n{font-size:2.4rem;font-weight:800;color:var(--gd)}
+#err{color:#c62828;font-weight:600;margin-top:10px;min-height:1.2em}
+.scale{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.scale div{padding:10px;border-radius:8px;background:var(--bg);border:2px solid var(--line);font-size:.9rem;text-align:center}
+.scale div.act{background:var(--g);color:#fff;border-color:var(--gd);font-weight:700}
+img{max-width:100%;height:auto;display:block;margin:auto;border-radius:8px}
+.scroll{overflow-x:auto}
+footer{text-align:center;padding:18px;color:var(--muted);font-size:.9rem}
